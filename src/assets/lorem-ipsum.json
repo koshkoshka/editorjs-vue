@@ -1,0 +1,158 @@
+[
+  {
+    "type": "header",
+    "data": {
+      "text": "Test header 2",
+      "level": 2
+    }
+  },
+  {
+    "type": "paragraph",
+    "data": {
+      "text": "Lorem ipsum..."
+    }
+  },
+  {
+    "type": "list",
+    "data": {
+      "style": "unordered",
+      "items": [
+        "This is a block-styled editor",
+        "Clean output data",
+        "Simple and powerful API"
+      ]
+    }
+  },
+  {
+    "type": "table",
+    "data": {
+      "withHeadings": true,
+      "stretched": false,
+      "content": [
+        [
+          "Kine",
+          "Pigs",
+          "Chicken"
+        ],
+        [
+          "1 pcs",
+          "3 pcs",
+          "12 pcs"
+        ],
+        [
+          "100$",
+          "200$",
+          "150$"
+        ]
+      ]
+    }
+  },
+  {
+    "type": "image",
+    "data": {
+      "file": {
+        "url": "https://placehold.co/400"
+      },
+      "caption": "Placeholder",
+      "withBorder": true,
+      "withBackground": false,
+      "stretched": true
+    }
+  },
+  {
+    "type": "code",
+    "data": {
+      "code": "body {\n font-size: 14px;\n line-height: 16px;\n}"
+    }
+  },
+  {
+    "type": "text",
+    "data": {
+      "text": "Create a directory for your module, enter it and run <span class=\"inline-code\">npm init</span> command."
+    }
+  },
+  {
+    "type": "linkTool",
+    "data": {
+      "link": "https://codex.so",
+      "meta": {
+        "title": "CodeX Team",
+        "site_name": "CodeX",
+        "description": "Club of web-development, design and marketing. We build team learning how to build full-valued projects on the world market.",
+        "image": {
+          "url": "https://codex.so/public/app/img/meta_img.png"
+        }
+      }
+    }
+  },
+  {
+    "type": "text",
+    "data": {
+      "text": "Create a directory for your module, enter it and run <mark class=\"cdx-marker\">npm init</mark> command."
+    }
+  },
+  {
+    "type": "delimiter",
+    "data": {}
+  },
+  {
+    "type": "raw",
+    "data": {
+      "html": "<div style=\"background: #000; color: #fff; font-size: 30px; padding: 50px;\">Any HTML code</div>"
+    }
+  },
+  {
+    "type": "embed",
+    "data": {
+      "service": "youtube",
+      "source": "https://www.youtube.com/watch?v=sxJ5FruEhpY",
+      "embed": "https://www.youtube.com/embed/sxJ5FruEhpY?si=VluKWpnB3l_sVXzy",
+      "width": 560,
+      "height": 315,
+      "caption": "Youtube player"
+    }
+  },
+  {
+    "type": "quote",
+    "data": {
+      "text": "The unexamined life is not worth living.",
+      "caption": "Socrates",
+      "alignment": "left"
+    }
+  },
+  {
+    "type": "warning",
+    "data": {
+      "title": "Note:",
+      "message": "Avoid using this method just for lulz. It can be very dangerous opposite your daily fun stuff."
+    }
+  },
+  {
+    "type": "personality",
+    "data": {
+      "name": "Elon Musk",
+      "description": "Elon Reeve Musk FRS is a technology entrepreneur, investor, and engineer. He holds South African, Canadian, and U.S. citizenship and is the founder",
+      "link": "https://twitter.com/elonmusk",
+      "photo": "https://picsum.photos/286"
+    }
+  },
+  {
+    "type": "checklist",
+    "data": {
+      "items": [
+        {
+          "text": "This is a block-styled editor",
+          "checked": true
+        },
+        {
+          "text": "Clean output data",
+          "checked": false
+        },
+        {
+          "text": "Simple and powerful API",
+          "checked": true
+        }
+      ]
+    }
+  }
+]

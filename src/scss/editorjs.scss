@@ -1,0 +1,17 @@
+span.inline-code {
+  background-color: var(--bs-highlight-bg);
+  font-family: monospace;
+  padding: 0 7px;
+  user-select: all;
+  color: var(--bs-code-color);
+}
+
+.raw-block {
+  overflow: hidden;
+  max-width: 100%;
+}
+
+iframe {
+  max-width: 100%;
+  overflow: hidden;
+}
